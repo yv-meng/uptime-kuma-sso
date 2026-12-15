@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/uptime-kuma-sso/bin/gateway_server.py --app uptime-kuma-sso --adapter uptime-kuma
